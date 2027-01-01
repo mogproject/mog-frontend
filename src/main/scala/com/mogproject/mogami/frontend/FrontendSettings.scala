@@ -7,7 +7,7 @@ import scala.concurrent.duration._
   */
 object FrontendSettings {
 
-  val currentYear = 2026
+  val currentYear = 2027
 
   val imageVersion = 4
 
